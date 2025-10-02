@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SillaVibe Gem Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="page-container">
+        <aside id="rules-sidebar">
+            <h3>게임 규칙</h3>
+            <ul>
+                <li><strong>목표:</strong> 같은 색 보석을 가로나 세로로 3개 이상 맞춰 없애는 것입니다.</li>
+                <li><strong>게임 방법:</strong> 보석을 클릭하여 선택한 후, 인접한 다른 보석을 클릭하여 위치를 바꿉니다.</li>
+                <li><strong>시간 제한:</strong> 1분 30초 안에 최대한 많은 점수를 획득해야 합니다.</li>
+                <li><strong>점수판:</strong> 3000점 이상 획득해야 점수판에 점수가 기록됩니다.</li>
+            <li><strong>보너스 점수:</strong> 보석을 5개 이상 맞추면 30점의 보너스 점수를 얻습니다.</li>
+            </ul>
+        </aside>
+
+        <div id="main-content">
+            <h1>신라바이브 보석 게임</h1>
+            <div id="game-container">
+                <main>
+                    <h2>점수: <span id="score">0</span></h2>
+                    <div id="board-container">
+                        <div id="board"></div>
+                        <div id="game-overlay">
+                            <p id="overlay-text">게임 시작</p>
+                            <button id="overlay-button">시작</button>
+                        </div>
+                    </div>
+                </main>
+            </div>
+        </div>
+
+        <aside id="sidebar">
+            <h2>시간: <span id="timer">1:30</span></h2>
+            <div id="scoreboard">
+                <h3>점수판</h3>
+                <ol id="score-list"></ol>
+            </div>
+        </aside>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
